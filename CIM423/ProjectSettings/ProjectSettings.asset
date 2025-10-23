@@ -144,8 +144,9 @@ PlayerSettings:
   bundleVersion: 0.1.0
   preloadedAssets:
   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  - {fileID: 8127217748590986965, guid: bb70ce3718a0c4e4fb1b5c6bb52d85c2, type: 2}
-  - {fileID: -577235420827614184, guid: ff4b47bc46ed0419fa4bcd581eac6827, type: 2}
+  - {fileID: 4259658735383994422, guid: bb70ce3718a0c4e4fb1b5c6bb52d85c2, type: 2}
+  - {fileID: 11400000, guid: 5a944ac8e49c5485db354da88a3b62a1, type: 2}
+  - {fileID: 1986620811297193049, guid: ff4b47bc46ed0419fa4bcd581eac6827, type: 2}
   - {fileID: 11400000, guid: 38dc4f0ff73754b809cb526bf47e7cef, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
@@ -528,6 +529,9 @@ PlayerSettings:
   - m_BuildTarget: Standalone
     m_StaticBatching: 1
     m_DynamicBatching: 0
+  - m_BuildTarget: Android
+    m_StaticBatching: 1
+    m_DynamicBatching: 0
   m_BuildTargetShaderSettings: []
   m_BuildTargetGraphicsJobs: []
   m_BuildTargetGraphicsJobMode: []
@@ -828,7 +832,10 @@ PlayerSettings:
   webGLCloseOnQuit: 0
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
-  scriptingDefineSymbols: {}
+  scriptingDefineSymbols:
+    Android: USE_INPUT_SYSTEM_POSE_CONTROL;USE_STICK_CONTROL_THUMBSTICKS
+    Standalone: USE_INPUT_SYSTEM_POSE_CONTROL;USE_STICK_CONTROL_THUMBSTICKS
+    Windows Store Apps: USE_INPUT_SYSTEM_POSE_CONTROL;USE_STICK_CONTROL_THUMBSTICKS
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
